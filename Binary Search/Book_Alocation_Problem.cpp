@@ -41,6 +41,7 @@ int allocateBooks(vector<int>&arr, int n, int m){
         st = mid + 1;
        }
      }
+
      return ans;
 }
 
