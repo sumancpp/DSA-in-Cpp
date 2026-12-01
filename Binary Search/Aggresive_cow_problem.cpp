@@ -42,5 +42,6 @@ int main(){
    vector<int>arr = {1, 2, 8, 4, 9};
    cout<<getDistance(arr, N, C)<<endl;
 
+  
     return 0;
 }
