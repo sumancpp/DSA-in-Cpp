@@ -3,7 +3,7 @@
 using namespace std;
 int main(){
 
-    pair<int, int> p = {5, 10};
+    pair<int, int> p = {5, 100};
 
     // cout<<p.first<<endl;
     // cout<<p.second<<endl;
