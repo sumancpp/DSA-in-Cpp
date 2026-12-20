@@ -29,7 +29,6 @@ cout<<endl;
 
 
 // Instead of create Iterator we can use auto in the for loop
-
  for(auto itr=vec.rbegin(); itr!=vec.rend(); itr++){
         cout<< *(itr) <<" ";
     }
